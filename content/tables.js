@@ -67,7 +67,7 @@ window.fnLamboTables = [
       "At Rakuten I led a team of 5 building dozens of mini-apps inside the Link superapp (6M+ daily users), including Rakumail, an email client, and a faster web rebuild of the native in-app chat with custom message types such as video carousels.",
       "I also refactored the Broadcasting dashboard that creates, sends and tracks consumer marketing messages. API calls on load went from 60 to 3, Zustand replaced prop chains of 70+ parameters, and the bundle lost several MB and 50+ npm packages.",
       "Before that, at Asurion, I led a UI team of 9 on a React, Redux and TypeScript CRM used by thousands of call-centre agents, and a Vue push-notification dashboard. Knowledge-base search got 100x faster, and five GreenSock animations replaced MP4 onboarding videos, saving 1.8 MB per download.",
-      "I dont have many visual examples of my due to NDAs, but here are a few screenshots of my work.",
+      "I don't have many visual examples of my work due to NDAs, but here are a few screenshots.",
     ],
     media: [
       {
