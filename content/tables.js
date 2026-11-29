@@ -4,7 +4,7 @@
  *
  *   title   the panel's heading, also the name of its stop on the progress strip
  *   scores  rows of [name, score] for the high score list under the title
- *   text    the paragraphs
+ *   text    the paragraphs; an entry can instead be one media item (as below), shown full width in its place
  *   media   optional: [{ type: "image" | "video" | "audio", file, subtitle }]; images and videos open full screen
  *   text2   optional: more paragraphs, shown after the media
  *   links   optional: [{ text, type: "download" | "youtube" | "link", file }], as buttons under the text
@@ -59,6 +59,11 @@ window.fnLamboTables = [
     ],
     text: [
       "My latest build is Formula Digital (formula-digital.io), a sim racing gear and games database I designed and built solo in about a week. It answers the question every new sim racer asks: what should I buy, and will it work on my console?",
+      {
+        type: "video",
+        subtitle: "Formula Digital - Walkthrough",
+        file: "./images/fd-walkthrough.mp4",
+      },
       "It covers nearly 400 products from 26 brands across 10 gear categories, plus over 90 racing games. Each category has a plain English buying guide, filters for specs like torque, drive type and platform, and side by side comparisons of up to three items that mark the better spec and can be shared by link. Game and gear pages carry over 1,000 curated press and video reviews.",
       "Members sign in with Google, Discord or an email link, build a profile of the rig they own, upload rig photos, and link Steam to import the racing games they own. There is a full admin panel, a contact form protected by Turnstile, and a problem report button on every page.",
       "Under the hood it is AstroJS server rendered on Cloudflare Workers, with D1 (SQLite) for data, R2 for images resized on the fly to AVIF and WebP, edge caching, and 26 schema migrations. SEO is built in: structured data, a sitemap, and share images generated per profile and per comparison.",
@@ -70,11 +75,6 @@ window.fnLamboTables = [
       "I don't have many visual examples of my work due to NDAs, but here are a few screenshots.",
     ],
     media: [
-      {
-        type: "video",
-        subtitle: "Formula Digital - Walkthrough",
-        file: "./images/fd-walkthrough.mp4",
-      },
       {
         type: "image",
         subtitle: "Formula Digital - Guides and Filters",
