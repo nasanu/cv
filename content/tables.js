@@ -23,7 +23,7 @@ window.fnLamboTables = [
     ],
     text: [
       "I am Nathan Brown, a software engineer with a passion for UX. I have been making apps and sites since I was a teenager, working professionally for over 15 years.",
-      "I have worked on a wide variety of projects, from small startups to large enterprises. I have experience in a wide range of technologies, including web development, mobile development, and now AI driven development.",
+      "I have worked in a wide variety of environments, from small startups to large enterprises. I have experience in a wide range of technologies, including web development, mobile development, and now AI driven development.",
       "This site is a showcase of my work, starting by detailing the site you are on right now.",
       "Kidshibuya.io is a single page built with the most basic of building blocks, just HTML, CSS and JavaScript. No npm installs, no libraries. It is designed to be fast, responsive and accessible. And let's not forget simple. Not everything needs to be a React app, and not everything needs to be a single page app. No loading bar, no three.js, just perfect 100s in Lighthouse and Page Speed Insights.",
     ],
