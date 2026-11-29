@@ -70,7 +70,7 @@ window.fnLamboTables = [
       ["DAYS", "7"],
     ],
     text: [
-      "Formula Digital (formula-digital.io) is a sim racing gear and games database I designed and built solo in about a week. It answers the question every new sim racer asks: what should I buy, and will it work on my console?",
+      "Formula Digital (<a href=\"https://formula-digital.io\" target=\"_blank\">formula-digital.io</a>) is a sim racing gear and games database I designed and built solo in about a week. It answers the question every new sim racer asks: what should I buy, and will it work on my console?",
       {
         type: "video",
         subtitle: "Formula Digital - Walkthrough",
