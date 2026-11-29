@@ -4,8 +4,10 @@
  *
  *   title   the panel's heading, also the name of its stop on the progress strip
  *   scores  rows of [name, score] for the high score list under the title
- *   text    the paragraphs; an entry can instead be one media item (as below), shown full width in its place
- *   media   optional: [{ type: "image" | "video" | "audio", file, subtitle }]; images and videos open full screen
+ *   text    the paragraphs; an entry can instead be one media item (as below), shown full width in its place, or a
+ *           list of them, shown side by side there
+ *   media   optional: [{ type: "image" | "video" | "audio", file, subtitle }]; images and videos open full screen; a
+ *           video can add thumb (seconds in) to show that frame before it plays, instead of the first
  *   text2   optional: more paragraphs, shown after the media
  *   links   optional: [{ text, type: "download" | "youtube" | "link", file }], as buttons under the text
  *
@@ -21,9 +23,9 @@ window.fnLamboTables = [
     ],
     text: [
       "I am Nathan Brown, a software engineer with a passion for UX. I have been making apps and sites since I was 15 years old, working professionally for the past 30 years.",
-      "I have worked on a wide variety of projects, in small startups to large enterprises. I have experience in a wide range of technologies, including web development, mobile development, and now AI driven development.",
+      "I have worked on a wide variety of projects, from small startups to large enterprises. I have experience in a wide range of technologies, including web development, mobile development, and now AI driven development.",
       "This site is a showcase of my work, starting by detailing the site you are on right now.",
-      "Kidshibuya.io single page built with the most basic of building blocks, just HTML, CSS and JavaScript. No npm installs, no libraries. It is designed to be fast, responsive and accessible. And lets not forget simple. Not everything needs to be a React app, and not everything needs to be a single page app. No loading bar, no three.js, just perfect 100s in Lighthouse and Page Speed Insights.",
+      "Kidshibuya.io is a single page built with the most basic of building blocks, just HTML, CSS and JavaScript. No npm installs, no libraries. It is designed to be fast, responsive and accessible. And let's not forget simple. Not everything needs to be a React app, and not everything needs to be a single page app. No loading bar, no three.js, just perfect 100s in Lighthouse and Page Speed Insights.",
     ],
     media: [
       {
@@ -39,7 +41,7 @@ window.fnLamboTables = [
     ],
 
     text2: [
-      "The road is just a collection of divs, the car a simple image with rotating css wheels...  The billboards that signpost my work are just divs with css. The only thing that is a bit more complex is the progress strip, which is just a collection of divs with background images and a little bit of JavaScript to make it scroll.",
+      "The road is just a collection of divs, the car a simple image with rotating CSS wheels... The billboards that signpost my work are just divs with CSS. The only thing that is a bit more complex is the progress strip, which is just a collection of divs with background images and a little bit of JavaScript to make it scroll.",
       "The sky is full of twinkling stars and if you are lucky, you might even see a shooting star. The buildings have window lights, but try flicking the sound on, you will get a surprise. And the vibe mode...",
     ],
     links: [
@@ -67,7 +69,21 @@ window.fnLamboTables = [
       "It covers nearly 400 products from 26 brands across 10 gear categories, plus over 90 racing games. Each category has a plain English buying guide, filters for specs like torque, drive type and platform, and side by side comparisons of up to three items that mark the better spec and can be shared by link. Game and gear pages carry over 1,000 curated press and video reviews.",
       "Members sign in with Google, Discord or an email link, build a profile of the rig they own, upload rig photos, and link Steam to import the racing games they own. There is a full admin panel, a contact form protected by Turnstile, and a problem report button on every page.",
       "Under the hood it is AstroJS server rendered on Cloudflare Workers, with D1 (SQLite) for data, R2 for images resized on the fly to AVIF and WebP, edge caching, and 26 schema migrations. SEO is built in: structured data, a sitemap, and share images generated per profile and per comparison.",
-      "AI does the busywork. A scheduled 'release watch' worker reads Steam, IGDB, brand sitemaps, news feeds and YouTube reviewers every day, has Claude sort real new products from DLC and noise, and drops them in an admin inbox. 'Fill in with AI' then researches a product on the web and prefills its specs, platforms and reviews, each checked against the site's own rules before I approve it. Other workers email a daily digest and alert me before storage costs leave the free tier.",
+      "AI does the busywork. A scheduled 'release watch' worker reads Steam, IGDB, brand sitemaps, news feeds and YouTube reviewers every day, has Claude sort real new products from DLC and noise, and drops them in an admin inbox. 'Fill in with AI' then researches a game, product or brand on the web and prefills what is missing, from release dates, specs and platforms to press reviews and logos, each checked against the site's own rules before I approve it. Other workers email a daily digest and alert me before storage costs leave the free tier.",
+      [
+        {
+          type: "video",
+          subtitle: "Fill in with AI - Game",
+          file: "./images/fd-game-ai-fill.mp4",
+          thumb: 15,
+        },
+        {
+          type: "video",
+          subtitle: "Fill in with AI - Manufacturer",
+          file: "./images/fd-manufacturer-ai-fill.mp4",
+          thumb: 15,
+        },
+      ],
       "I'm a senior front-end developer and team lead. My core stack is TypeScript, React (including React 19 and the React Compiler), Zustand, Redux, Vue, Angular, Astro and Web Components, on top of solid HTML5, CSS3 and Sass.",
       "At Rakuten I led a team of 5 building dozens of mini-apps inside the Link superapp (6M+ daily users), including Rakumail, an email client, and a faster web rebuild of the native in-app chat with custom message types such as video carousels.",
       "I also refactored the Broadcasting dashboard that creates, sends and tracks consumer marketing messages. API calls on load went from 60 to 3, Zustand replaced prop chains of 70+ parameters, and the bundle lost several MB and 50+ npm packages.",
