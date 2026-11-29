@@ -7,7 +7,7 @@
  *   text    the paragraphs
  *   media   optional: [{ type: "image" | "video" | "audio", file, subtitle }]; images and videos open full screen
  *   text2   optional: more paragraphs, shown after the media
- *   links   optional: [{ text, type: "download" | "youtube", file }], as buttons under the text
+ *   links   optional: [{ text, type: "download" | "youtube" | "link", file }], as buttons under the text
  *
  * File paths are relative to the page (index.html), not to this file.
  */
@@ -58,6 +58,11 @@ window.fnLamboTables = [
       ["CSS", "8100"],
     ],
     text: [
+      "My latest build is Formula Digital (formula-digital.io), a sim racing gear and games database I designed and built solo in about a week. It answers the question every new sim racer asks: what should I buy, and will it work on my console?",
+      "It covers nearly 400 products from 26 brands across 10 gear categories, plus over 90 racing games. Each category has a plain English buying guide, filters for specs like torque, drive type and platform, and side by side comparisons of up to three items that mark the better spec and can be shared by link. Game and gear pages carry over 1,000 curated press and video reviews.",
+      "Members sign in with Google, Discord or an email link, build a profile of the rig they own, upload rig photos, and link Steam to import the racing games they own. There is a full admin panel, a contact form protected by Turnstile, and a problem report button on every page.",
+      "Under the hood it is AstroJS server rendered on Cloudflare Workers, with D1 (SQLite) for data, R2 for images resized on the fly to AVIF and WebP, edge caching, and 26 schema migrations. SEO is built in: structured data, a sitemap, and share images generated per profile and per comparison.",
+      "AI does the busywork. A scheduled 'release watch' worker reads Steam, IGDB, brand sitemaps, news feeds and YouTube reviewers every day, has Claude sort real new products from DLC and noise, and drops them in an admin inbox. 'Fill in with AI' then researches a product on the web and prefills its specs, platforms and reviews, each checked against the site's own rules before I approve it. Other workers email a daily digest and alert me before storage costs leave the free tier.",
       "I'm a senior front-end developer and team lead. My core stack is TypeScript, React (including React 19 and the React Compiler), Zustand, Redux, Vue, Angular, Astro and Web Components, on top of solid HTML5, CSS3 and Sass.",
       "At Rakuten I led a team of 5 building dozens of mini-apps inside the Link superapp (6M+ daily users), including Rakumail, an email client, and a faster web rebuild of the native in-app chat with custom message types such as video carousels.",
       "I also refactored the Broadcasting dashboard that creates, sends and tracks consumer marketing messages. API calls on load went from 60 to 3, Zustand replaced prop chains of 70+ parameters, and the bundle lost several MB and 50+ npm packages.",
@@ -65,6 +70,31 @@ window.fnLamboTables = [
       "I dont have many visual examples of my due to NDAs, but here are a few screenshots of my work.",
     ],
     media: [
+      {
+        type: "video",
+        subtitle: "Formula Digital - Walkthrough",
+        file: "./images/fd-walkthrough.mp4",
+      },
+      {
+        type: "image",
+        subtitle: "Formula Digital - Guides and Filters",
+        file: "./images/fd-gear.jpg",
+      },
+      {
+        type: "image",
+        subtitle: "Formula Digital - Product Page",
+        file: "./images/fd-product.jpg",
+      },
+      {
+        type: "image",
+        subtitle: "Formula Digital - Compare",
+        file: "./images/fd-compare.jpg",
+      },
+      {
+        type: "image",
+        subtitle: "Formula Digital - Game Page",
+        file: "./images/fd-game.jpg",
+      },
       {
         type: "image",
         subtitle: "Vue Analytics Dash",
@@ -84,6 +114,13 @@ window.fnLamboTables = [
     text2: [
       "My full-stack background helps me design better APIs with backend teams: PHP, .NET/C#, Node.js, MongoDB, SQL Server, MySQL and AWS. At GoGo World I built a custom .NET CMS and four multilingual sites, cutting translation time from a week to minutes and page weight by about 97%, which grew organic search traffic by over 500%.",
       "I also work with testing (Jest, Vitest), CI/CD (GitHub Actions, CircleCI, Jenkins), WebRTC video, SSO, Elasticsearch, Algolia and analytics. I write code by hand and with AI coding tools, and review everything that ships.",
+    ],
+    links: [
+      {
+        text: "Formula Digital",
+        type: "link",
+        file: "https://formula-digital.io/",
+      },
     ],
   },
   {
