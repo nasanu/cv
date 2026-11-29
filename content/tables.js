@@ -22,7 +22,7 @@ window.fnLamboTables = [
       ["B_N", "70"],
     ],
     text: [
-      "I am Nathan Brown, a software engineer with a passion for UX. I have been making apps and sites since I was 15 years old, working professionally for the past 30 years.",
+      "I am Nathan Brown, a software engineer with a passion for UX. I have been making apps and sites since I was a teenager, working professionally for over 15 years.",
       "I have worked on a wide variety of projects, from small startups to large enterprises. I have experience in a wide range of technologies, including web development, mobile development, and now AI driven development.",
       "This site is a showcase of my work, starting by detailing the site you are on right now.",
       "Kidshibuya.io is a single page built with the most basic of building blocks, just HTML, CSS and JavaScript. No npm installs, no libraries. It is designed to be fast, responsive and accessible. And let's not forget simple. Not everything needs to be a React app, and not everything needs to be a single page app. No loading bar, no three.js, just perfect 100s in Lighthouse and Page Speed Insights.",
@@ -46,21 +46,31 @@ window.fnLamboTables = [
     ],
     links: [
       {
-        text: "Resume",
+        text: "Resume (PDF)",
+        type: "download",
+        file: "./content/NathanBrown_CV_2026.pdf",
+      },
+      {
+        text: "Resume (Word)",
         type: "download",
         file: "./content/NathanBrown_CV_2026.docx",
+      },
+      {
+        text: "LinkedIn",
+        type: "link",
+        file: "https://www.linkedin.com/in/kidshibuya/",
       },
     ],
   },
   {
-    title: "LEET SKILLS",
+    title: "LATEST BUILD",
     scores: [
-      ["REACT", "9001"],
-      ["TS", "8900"],
-      ["CSS", "8100"],
+      ["GEAR", "396"],
+      ["GAMES", "92"],
+      ["DAYS", "7"],
     ],
     text: [
-      "My latest build is Formula Digital (formula-digital.io), a sim racing gear and games database I designed and built solo in about a week. It answers the question every new sim racer asks: what should I buy, and will it work on my console?",
+      "Formula Digital (formula-digital.io) is a sim racing gear and games database I designed and built solo in about a week. It answers the question every new sim racer asks: what should I buy, and will it work on my console?",
       {
         type: "video",
         subtitle: "Formula Digital - Walkthrough",
@@ -84,6 +94,45 @@ window.fnLamboTables = [
           thumb: 15,
         },
       ],
+    ],
+    media: [
+      {
+        type: "image",
+        subtitle: "Guides and Filters",
+        file: "./images/fd-gear.jpg",
+      },
+      {
+        type: "image",
+        subtitle: "Product Page",
+        file: "./images/fd-product.jpg",
+      },
+      {
+        type: "image",
+        subtitle: "Compare",
+        file: "./images/fd-compare.jpg",
+      },
+      {
+        type: "image",
+        subtitle: "Game Page",
+        file: "./images/fd-game.jpg",
+      },
+    ],
+    links: [
+      {
+        text: "Formula Digital",
+        type: "link",
+        file: "https://formula-digital.io/",
+      },
+    ],
+  },
+  {
+    title: "LEET SKILLS",
+    scores: [
+      ["REACT", "9001"],
+      ["TS", "8900"],
+      ["CSS", "8100"],
+    ],
+    text: [
       "I'm a senior front-end developer and team lead. My core stack is TypeScript, React (including React 19 and the React Compiler), Zustand, Redux, Vue, Angular, Astro and Web Components, on top of solid HTML5, CSS3 and Sass.",
       "At Rakuten I led a team of 5 building dozens of mini-apps inside the Link superapp (6M+ daily users), including Rakumail, an email client, and a faster web rebuild of the native in-app chat with custom message types such as video carousels.",
       "I also refactored the Broadcasting dashboard that creates, sends and tracks consumer marketing messages. API calls on load went from 60 to 3, Zustand replaced prop chains of 70+ parameters, and the bundle lost several MB and 50+ npm packages.",
@@ -91,26 +140,6 @@ window.fnLamboTables = [
       "I don't have many visual examples of my work due to NDAs, but here are a few screenshots.",
     ],
     media: [
-      {
-        type: "image",
-        subtitle: "Formula Digital - Guides and Filters",
-        file: "./images/fd-gear.jpg",
-      },
-      {
-        type: "image",
-        subtitle: "Formula Digital - Product Page",
-        file: "./images/fd-product.jpg",
-      },
-      {
-        type: "image",
-        subtitle: "Formula Digital - Compare",
-        file: "./images/fd-compare.jpg",
-      },
-      {
-        type: "image",
-        subtitle: "Formula Digital - Game Page",
-        file: "./images/fd-game.jpg",
-      },
       {
         type: "image",
         subtitle: "Vue Analytics Dash",
@@ -130,13 +159,6 @@ window.fnLamboTables = [
     text2: [
       "My full-stack background helps me design better APIs with backend teams: PHP, .NET/C#, Node.js, MongoDB, SQL Server, MySQL and AWS. At GoGo World I built a custom .NET CMS and four multilingual sites, cutting translation time from a week to minutes and page weight by about 97%, which grew organic search traffic by over 500%.",
       "I also work with testing (Jest, Vitest), CI/CD (GitHub Actions, CircleCI, Jenkins), WebRTC video, SSO, Elasticsearch, Algolia and analytics. I write code by hand and with AI coding tools, and review everything that ships.",
-    ],
-    links: [
-      {
-        text: "Formula Digital",
-        type: "link",
-        file: "https://formula-digital.io/",
-      },
     ],
   },
   {

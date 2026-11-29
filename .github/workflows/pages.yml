@@ -1,4 +1,4 @@
-# Deploys the repo (lambo.html, lib/lambo.js and its assets) to GitHub Pages as a static site
+# Deploys the repo (index.html, lib/lambo.js, content/ and the assets) to GitHub Pages as a static site, with no build step
 name: Deploy to Pages
 
 on:
