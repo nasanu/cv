@@ -6,7 +6,7 @@
     <!-- text sizes (1rem) follow the phone's own text size setting: Chrome on Android with this tag, iOS Safari with the
          -apple-system-body font below. So no font size may be set on the html element here. -->
     <meta name="text-scale" content="scale" />
-    <title>Nathan Brown - Portfolio</title>
+    <title>Nathan Brown – Senior Front-End Lead | Portfolio</title>
     <meta
       name="description"
       content="The portfolio of Nathan Brown, a software engineer with over 15 years of professional experience. Take a white Countach down a neon retrowave highway, past billboards of his work, in a site built from nothing but HTML, CSS and JavaScript."
@@ -18,7 +18,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Nathan Brown" />
     <meta property="og:url" content="https://kidshibuya.io/" />
-    <meta property="og:title" content="Nathan Brown - Portfolio" />
+    <meta property="og:title" content="Nathan Brown – Senior Front-End Lead | Portfolio" />
     <meta
       property="og:description"
       content="Insert coin: drive a white Countach down a neon retrowave highway, past billboards of over 15 years of software engineering."
@@ -32,7 +32,7 @@
       content="A white Lamborghini Countach on a neon highway at night, beside a wireframe city, as three fighter jets pull up past a striped retrowave sun"
     />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Nathan Brown - Portfolio" />
+    <meta name="twitter:title" content="Nathan Brown – Senior Front-End Lead | Portfolio" />
     <meta
       name="twitter:description"
       content="Insert coin: drive a white Countach down a neon retrowave highway, past billboards of over 15 years of software engineering."
@@ -48,6 +48,33 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="theme-color" content="#000000" />
+    <!-- who the page is about, for search engines (a profile page about a person) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://kidshibuya.io/",
+        "name": "Nathan Brown – Senior Front-End Lead",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Nathan Brown",
+          "jobTitle": "Senior Front-End Lead",
+          "description": "Senior front-end developer and team lead with over 15 years of professional experience in TypeScript, React, Vue, Angular, Astro and Web Components, and AI-assisted development.",
+          "url": "https://kidshibuya.io/",
+          "image": "https://kidshibuya.io/images/me.jpg",
+          "sameAs": [
+            "https://www.linkedin.com/in/kidshibuya/",
+            "https://www.youtube.com/@FormulaDigital",
+            "https://www.youtube.com/@Bike-Nonsense"
+          ],
+          "knowsAbout": ["TypeScript", "React", "Vue", "Angular", "Astro", "Web Components", "CSS", "Web accessibility", "AI-assisted development"]
+        }
+      }
+    </script>
+    <!-- with JavaScript the scene shows the content below in its panels, so the plain copy is hidden from the start -->
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
     <style>
       html,
       body {
@@ -72,11 +99,142 @@
         position: fixed;
         inset: 0;
       }
+      /* The content of the billboards' panels, as plain HTML: the scene reads it (see readTables in lib/lambo.js), and
+         search engines index it. With JavaScript it is hidden, since the scene shows it; without, it is the page. */
+      .js .cv,
+      fn-lambo:not(:defined) {
+        display: none;
+      }
+      .cv {
+        position: fixed;
+        inset: 0;
+        overflow: auto;
+        box-sizing: border-box;
+        padding: 2rem 1.5rem;
+        color: #d9e8ff;
+        font: 1rem / 1.6 ui-monospace, "Cascadia Mono", Consolas, "Courier New", monospace;
+        -webkit-user-select: text;
+        user-select: text;
+      }
+      .cv > * {
+        max-width: 48rem;
+        margin-inline: auto;
+      }
+      .cv h1,
+      .cv h2 {
+        color: #fff3a8;
+      }
+      .cv a {
+        color: #7df3ff;
+      }
+      .cv img,
+      .cv video {
+        max-width: 100%;
+        height: auto;
+      }
+      .cv .gallery {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+      .cv .gallery figure {
+        flex: 1 1 14rem;
+        margin: 0;
+      }
     </style>
   </head>
   <body>
     <fn-lambo fill src="./images/lambo-transparent.png" avatar="./images/me.jpg" speed="0.2"></fn-lambo>
-    <script src="./content/tables.js"></script>
+    <!-- what each billboard's panel says, in driving order: see readTables in lib/lambo.js for the format -->
+    <main class="cv">
+      <h1>Nathan Brown</h1>
+      <p>Senior front-end lead · AI-assisted development</p>
+      <section>
+        <h2>Me</h2>
+        <ol class="scores">
+          <li><span>F_D</span> <span>9478</span></li>
+          <li><span>007</span> <span>1337</span></li>
+          <li><span>B_N</span> <span>70</span></li>
+        </ol>
+        <p>I am Nathan Brown, a software engineer with a passion for UX. I have been making apps and sites since I was a teenager, working professionally for over 15 years.</p>
+        <p>I have worked in a wide variety of environments, from small startups to large enterprises. I have experience in a wide range of technologies, including web development, mobile development, and now AI driven development.</p>
+        <p>This site is a showcase of my work, starting by detailing the site you are on right now.</p>
+        <p>Kidshibuya.io is a single page built with the most basic of building blocks, just HTML, CSS and JavaScript. No npm installs, no libraries. It is designed to be fast, responsive and accessible. And let's not forget simple. Not everything needs to be a React app, and not everything needs to be a single page app. No loading bar, no three.js, just perfect 100s in Lighthouse and Page Speed Insights.</p>
+        <div class="gallery">
+          <figure><img src="./images/cv-100.png" alt="Lighthouse" loading="lazy" /><figcaption>Lighthouse</figcaption></figure>
+          <figure><img src="./images/pageSpeedPerfect.png" alt="Page Speed Insights" loading="lazy" /><figcaption>Page Speed Insights</figcaption></figure>
+        </div>
+        <p>The road is just a collection of divs, the car a simple image with rotating CSS wheels... The billboards that signpost my work are just divs with CSS. The only thing that is a bit more complex is the progress strip, which is just a collection of divs with background images and a little bit of JavaScript to make it scroll.</p>
+        <p>The sky is full of twinkling stars and if you are lucky, you might even see a shooting star. The buildings have window lights, but try flicking the sound on, you will get a surprise. And the vibe mode...</p>
+        <ul class="links">
+          <li><a href="./content/NathanBrown_CV_2026.pdf" data-type="download" download>Resume (PDF)</a></li>
+          <li><a href="./content/NathanBrown_CV_2026.docx" data-type="download" download>Resume (Word)</a></li>
+          <li><a href="https://www.linkedin.com/in/kidshibuya/" data-type="link">LinkedIn</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Latest build</h2>
+        <ol class="scores">
+          <li><span>GEAR</span> <span>396</span></li>
+          <li><span>GAMES</span> <span>92</span></li>
+          <li><span>DAYS</span> <span>7</span></li>
+        </ol>
+        <p>Formula Digital (<a href="https://formula-digital.io" target="_blank">formula-digital.io</a>) is a sim racing gear and games database I designed and built solo in about a week. It answers the question every new sim racer asks: what should I buy, and will it work on my console?</p>
+        <figure><video src="./images/fd-walkthrough.mp4" controls preload="none"></video><figcaption>Formula Digital - Walkthrough</figcaption></figure>
+        <p>It covers nearly 400 products from 26 brands across 10 gear categories, plus over 90 racing games. Each category has a plain English buying guide, filters for specs like torque, drive type and platform, and side by side comparisons of up to three items that mark the better spec and can be shared by link. Game and gear pages carry over 1,000 curated press and video reviews.</p>
+        <p>Members sign in with Google, Discord or an email link, build a profile of the rig they own, upload rig photos, and link Steam to import the racing games they own. There is a full admin panel, a contact form protected by Turnstile, and a problem report button on every page.</p>
+        <p>Under the hood it is AstroJS server rendered on Cloudflare Workers, with D1 (SQLite) for data, R2 for images resized on the fly to AVIF and WebP, edge caching, and 26 schema migrations. SEO is built in: structured data, a sitemap, and share images generated per profile and per comparison.</p>
+        <p>AI does the busywork. A scheduled 'release watch' worker reads Steam, IGDB, brand sitemaps, news feeds and YouTube reviewers every day, has Claude sort real new products from DLC and noise, and drops them in an admin inbox. 'Fill in with AI' then researches a game, product or brand on the web and prefills what is missing, from release dates, specs and platforms to press reviews and logos, each checked against the site's own rules before I approve it. Other workers email a daily digest and alert me before storage costs leave the free tier.</p>
+        <div class="gallery">
+          <figure><video src="./images/fd-game-ai-fill.mp4" data-thumb="15" controls preload="none"></video><figcaption>Fill in with AI - Game</figcaption></figure>
+          <figure><video src="./images/fd-manufacturer-ai-fill.mp4" data-thumb="15" controls preload="none"></video><figcaption>Fill in with AI - Manufacturer</figcaption></figure>
+        </div>
+        <div class="gallery">
+          <figure><img src="./images/fd-gear.jpg" alt="Guides and Filters" loading="lazy" /><figcaption>Guides and Filters</figcaption></figure>
+          <figure><img src="./images/fd-product.jpg" alt="Product Page" loading="lazy" /><figcaption>Product Page</figcaption></figure>
+          <figure><img src="./images/fd-compare.jpg" alt="Compare" loading="lazy" /><figcaption>Compare</figcaption></figure>
+          <figure><img src="./images/fd-game.jpg" alt="Game Page" loading="lazy" /><figcaption>Game Page</figcaption></figure>
+        </div>
+        <ul class="links">
+          <li><a href="https://formula-digital.io/" data-type="link">Formula Digital</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Leet skills</h2>
+        <ol class="scores">
+          <li><span>REACT</span> <span>9001</span></li>
+          <li><span>TS</span> <span>8900</span></li>
+          <li><span>CSS</span> <span>8100</span></li>
+        </ol>
+        <p>I'm a senior front-end developer and team lead. My core stack is TypeScript, React (including React 19 and the React Compiler), Zustand, Redux, Vue, Angular, Astro and Web Components, on top of solid HTML5, CSS3 and Sass.</p>
+        <p>At Rakuten I led a team of 5 building dozens of mini-apps inside the Link superapp (6M+ daily users), including Rakumail, an email client, and a faster web rebuild of the native in-app chat with custom message types such as video carousels.</p>
+        <p>I also refactored the Broadcasting dashboard that creates, sends and tracks consumer marketing messages. API calls on load went from 60 to 3, Zustand replaced prop chains of 70+ parameters, and the bundle lost several MB and 50+ npm packages.</p>
+        <p>Before that, at Asurion, I led a UI team of 9 on a React, Redux and TypeScript CRM used by thousands of call-centre agents, and a Vue push-notification dashboard. Knowledge-base search got 100x faster, and five GreenSock animations replaced MP4 onboarding videos, saving 1.8 MB per download.</p>
+        <p>I don't have many visual examples of my work due to NDAs, but here are a few screenshots.</p>
+        <div class="gallery">
+          <figure><img src="./images/himawariCut.jpg" alt="Vue Analytics Dash" loading="lazy" /><figcaption>Vue Analytics Dash</figcaption></figure>
+          <figure><img src="./images/frontend1.jpg" alt="My CMS - FE Editing" loading="lazy" /><figcaption>My CMS - FE Editing</figcaption></figure>
+          <figure><img src="./images/backend1.jpg" alt="My CMS - BE Editing" loading="lazy" /><figcaption>My CMS - BE Editing</figcaption></figure>
+        </div>
+        <p>My full-stack background helps me design better APIs with backend teams: PHP, .NET/C#, Node.js, MongoDB, SQL Server, MySQL and AWS. At GoGo World I built a custom .NET CMS and four multilingual sites, cutting translation time from a week to minutes and page weight by about 97%, which grew organic search traffic by over 500%.</p>
+        <p>I also work with testing (Jest, Vitest), CI/CD (GitHub Actions, CircleCI, Jenkins), WebRTC video, SSO, Elasticsearch, Algolia and analytics. I write code by hand and with AI coding tools, and review everything that ships.</p>
+      </section>
+      <section>
+        <h2>The human</h2>
+        <ol class="scores">
+          <li><span>CYCL</span> <span>64000</span></li>
+          <li><span>YT</span> <span>29339</span></li>
+          <li><span>TVL</span> <span>10220</span></li>
+        </ol>
+        <p>So now, a little about me...</p>
+        <p>I find I spend most of my free time doing one of three things: cycling, making videos or traveling.</p>
+        <p>I have four bikes at the time of writing, though hopefully I can reduce that somewhat. I also have a cycling YouTube channel, linked below. Another YouTube channel is Formula Digital, all about sim racing. Travel is something I combine with all my hobbies, traveling to F1 races and also traveling to cycle.</p>
+        <ul class="links">
+          <li><a href="https://www.youtube.com/@FormulaDigital" data-type="youtube">Formula Digital</a></li>
+          <li><a href="https://www.youtube.com/@Bike-Nonsense" data-type="youtube">Bike Nonsense</a></li>
+        </ul>
+      </section>
+    </main>
     <script src="./lib/lambo.js"></script>
     <script>
       // On a phone in landscape, the first tap takes the page full screen, with no browser bar (a browser only allows

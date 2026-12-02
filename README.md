@@ -42,23 +42,26 @@ Opening `index.html` straight from disk mostly works too, but the equaliser need
 
 ## How it's put together
 
-- [index.html](index.html): the full screen page, its metadata and share previews
+- [index.html](index.html): the full screen page, its metadata, share previews and structured data, and what each billboard's panel says (as plain HTML, so search engines and browsers without JavaScript can read it)
+- [robots.txt](robots.txt) and [sitemap.xml](sitemap.xml): for search engines
 - [lib/lambo.js](lib/lambo.js): the `<fn-lambo>` web component, which is the whole scene, its controls and the text panels
-- [content/tables.js](content/tables.js): what each billboard's panel says, kept apart from the code so it can be edited on its own
 - [images/](images/) and [music/](music/): pictures, videos and the soundtrack
 - [content/](content/): the resume as PDF and Word
 
 ### Editing the panels
 
-Each entry in [content/tables.js](content/tables.js) is one billboard, in driving order:
+The panels' content is the `<main class="cv">` in [index.html](index.html), one `<section>` per billboard, in driving order. The scene reads it (`readTables` in [lib/lambo.js](lib/lambo.js)) and hides it; without JavaScript it is shown as a plain page. A section holds:
 
-- `title` and `scores`: the panel's heading and its high score list
-- `text`: paragraphs. An entry can instead be one media item, shown full width in its place, or a list of media items, shown side by side.
-- `media`: a gallery of `{ type: "image" | "video" | "audio", file, subtitle }`. A video can add `thumb` (seconds) to choose its preview frame.
-- `text2`: more paragraphs after the gallery
-- `links`: buttons of type `download`, `youtube` or `link`
+- `<h2>`: the panel's title (shown in capitals)
+- `<ol class="scores">`: the high score list, an `<li>` of two `<span>`s (name, score) per row
+- `<p>`: paragraphs, links and all
+- `<figure>`: one picture, video or audio with its `<figcaption>`, full width in its place. A video can add `data-thumb` (seconds) to choose its preview frame. Give pictures `loading="lazy"` and videos `preload="none"`, so the hidden copy doesn't download them.
+- `<div class="gallery">`: several `<figure>`s side by side
+- `<ul class="links">`: buttons under the text, an `<a>` each with `data-type` `download`, `youtube` or `link`
 
-Each billboard's pixel art is drawn in `FnLambo.arts` in [lib/lambo.js](lib/lambo.js), at the same position as its entry in `tables.js`.
+Paragraphs and media appear in the order they're written.
+
+Each billboard's pixel art is drawn in `FnLambo.arts` in [lib/lambo.js](lib/lambo.js), at the same position as its section in `index.html`.
 
 ### Screens
 
